@@ -287,7 +287,7 @@ export function KeyframeParam({
           <line x1="0" y1="48" x2="220" y2="48" className="kf-grid" />
           <polyline
             fill="none"
-            stroke="#22c55e"
+            stroke="#10b981"
             strokeWidth="1.5"
             points={pts.join(" ")}
           />
@@ -296,7 +296,7 @@ export function KeyframeParam({
             y1="0"
             x2={(localTimeUs / span) * 220}
             y2="54"
-            stroke="#ef4444"
+            stroke="#f43f5e"
             strokeWidth="1"
           />
           {kfs.map((kf: Keyframe) => {

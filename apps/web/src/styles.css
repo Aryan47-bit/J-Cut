@@ -3,8 +3,8 @@
   font:
     13.5px/1.45 "Segoe UI Variable", "Inter", system-ui, -apple-system, sans-serif;
   font-variant-numeric: tabular-nums;
-  background: #0a0a0c;
-  color: #f2ecec;
+  background: #08090c;
+  color: #edf0f5;
 }
 code,
 .kf-num,
@@ -22,8 +22,8 @@ input,
 select {
   font: inherit;
   color: inherit;
-  background: #17181b;
-  border: 1px solid #3d2226;
+  background: #171a21;
+  border: 1px solid #262b36;
   border-radius: 0;
   padding: 6px 10px;
   transition: background 0.12s ease, border-color 0.12s ease;
@@ -40,19 +40,19 @@ a {
   cursor: pointer;
 }
 button:hover {
-  background: #24191b;
-  border-color: #dc2626;
+  background: #1e2430;
+  border-color: #2563eb;
 }
 button:active:not(:disabled) {
-  background: #143321;
-  border-color: #22c55e;
+  background: #132a24;
+  border-color: #10b981;
 }
 button:disabled {
   opacity: 0.4;
   cursor: default;
 }
 :focus-visible {
-  outline: 1.5px solid #ef4444;
+  outline: 1.5px solid #38bdf8;
 }
 a {
   color: inherit;
@@ -68,13 +68,13 @@ h2 {
   margin: 12px 0;
 }
 p {
-  color: #a69b9d;
+  color: #8e96a6;
   line-height: 1.55;
 }
 small {
   font-size: 10px;
   letter-spacing: 0.12em;
-  color: #9e9395;
+  color: #8e96a6;
   font-weight: 650;
 }
 header,
@@ -90,8 +90,8 @@ article {
 header {
   min-height: 48px;
   padding: 6px 14px;
-  border-bottom: 1px solid #3a1f23;
-  background: #111214;
+  border-bottom: 1px solid #262b36;
+  background: #101217;
 }
 .brand {
   font-weight: 700;
@@ -100,7 +100,7 @@ header {
   gap: 8px;
 }
 .brand b {
-  background: #dc2626;
+  background: #2563eb;
   color: #ffffff;
   border-radius: 0;
   padding: 3px 7px;
@@ -111,18 +111,18 @@ nav {
   margin-left: auto;
 }
 .status {
-  color: #4ade80;
+  color: #34d399;
   max-width: 35vw;
   font-size: 12px;
 }
 .accent {
-  background: #b91c1c;
+  background: #1d4ed8;
   color: #ffffff;
   font-weight: 600;
-  border-color: #ef4444;
+  border-color: #3b82f6;
 }
 .accent:hover {
-  background: #dc2626;
+  background: #2563eb;
 }
 .editor {
   height: 100vh;
@@ -147,41 +147,41 @@ nav {
   border-right: 0;
 }
 .workspace > aside {
-  background: #111214;
+  background: #101217;
 }
 .resizer-v {
-  background: #2c1e21;
+  background: #202530;
   cursor: col-resize;
   transition: background 0.12s;
 }
 .resizer-v:hover {
-  background: #dc2626;
+  background: #e11d48;
 }
 .resizer-h {
   height: 5px;
-  background: #2c1e21;
+  background: #202530;
   cursor: row-resize;
   flex-shrink: 0;
   transition: background 0.12s;
 }
 .resizer-h:hover {
-  background: #dc2626;
+  background: #e11d48;
 }
 .import {
   width: 100%;
-  border: 1px dashed #22c55e;
+  border: 1px dashed #2563eb;
   padding: 14px 5px;
-  background: #121c16;
+  background: #111827;
 }
 .asset {
   display: flex;
   align-items: center;
   gap: 8px;
   padding: 10px 0;
-  border-bottom: 1px solid #261b1d;
+  border-bottom: 1px solid #1e232d;
 }
 .asset > span {
-  color: #4ade80;
+  color: #34d399;
 }
 .asset > div {
   min-width: 0;
@@ -250,13 +250,13 @@ aside form input {
 .draft {
   padding: 10px;
   margin-top: 8px;
-  background: #1a1214;
-  border: 1px solid #7f1d1d;
+  background: #15121d;
+  border: 1px solid #be123c;
   border-radius: 0;
 }
 .timeline {
   padding: 8px 14px;
-  background: #0c0d0f;
+  background: #0a0b0f;
   flex: 1 1 44%;
   min-height: 0;
   display: flex;
@@ -276,8 +276,8 @@ aside form input {
   flex-direction: column;
   gap: 5px;
   padding: 6px 4px;
-  background: #111214;
-  border: 1px solid #3a1f23;
+  background: #101217;
+  border: 1px solid #262b36;
   border-radius: 0;
   align-items: center;
 }
@@ -289,14 +289,14 @@ aside form input {
   place-items: center;
   font-size: 13px;
   font-weight: 600;
-  background: #17181b;
-  border: 1px solid #3d2226;
+  background: #171a21;
+  border: 1px solid #262b36;
   clip-path: polygon(0 0, calc(100% - 5px) 0, 100% 5px, 100% 100%, 0 100%);
 }
 .quick-tools button[aria-pressed="true"] {
-  background: #15803d;
+  background: #059669;
   color: #ffffff;
-  border-color: #22c55e;
+  border-color: #34d399;
 }
 .bar {
   justify-content: flex-start;
@@ -321,35 +321,35 @@ aside form input {
   gap: 6px;
 }
 .row.track-selected {
-  background: #14332166;
-  outline: 1px solid #22c55e;
+  background: #1e3a8a44;
+  outline: 1px solid #38bdf8;
 }
 .asset.selected {
-  background: #14332166;
-  outline: 1px solid #22c55e;
+  background: #1e3a8a44;
+  outline: 1px solid #38bdf8;
 }
 .marker-dot.active {
-  background: #dc2626;
+  background: #e11d48;
   color: #ffffff;
   border-color: #fff;
 }
 .clip-marker.active {
-  background: #ef4444;
+  background: #f43f5e;
   border-color: #fff;
   transform: translateX(-50%) scale(1.3);
 }
 .row {
-  border-top: 1px solid #23181a;
+  border-top: 1px solid #1e232d;
   padding: 4px 0;
 }
 .row > button {
   text-align: left;
   border: 0;
-  background: #141518;
+  background: #101217;
 }
 .lane {
   height: 40px;
-  background: #131417;
+  background: #12141a;
   border-radius: 0;
   position: relative;
 }
@@ -361,16 +361,16 @@ aside form input {
   align-items: center;
   gap: 6px;
   padding: 0 8px 0 0;
-  background: #142a1e;
+  background: #0d2821;
   text-align: left;
-  border: 1px solid #22c55e;
+  border: 1px solid #10b981;
 }
 .clip-thumb {
   height: 100%;
   width: 52px;
   object-fit: cover;
   flex-shrink: 0;
-  border-right: 1px solid #0a0a0c;
+  border-right: 1px solid #08090c;
 }
 .clip-label {
   overflow: hidden;
@@ -385,7 +385,7 @@ aside form input {
   gap: 5px;
 }
 .clip.active {
-  border: 2px solid #ef4444;
+  border: 2px solid #f43f5e;
 }
 .clip.razor-mode {
   cursor: crosshair;
@@ -435,7 +435,7 @@ aside form input {
   width: 11px;
   height: 15px;
   transform: translateX(-50%);
-  background: #ef4444;
+  background: #f43f5e;
   pointer-events: none;
   z-index: 4;
 }
@@ -445,7 +445,7 @@ aside form input {
   bottom: 0;
   width: 2px;
   transform: translateX(-50%);
-  background: #ef4444;
+  background: #f43f5e;
   pointer-events: none;
   z-index: 3;
 }
@@ -701,9 +701,9 @@ aside form input {
   font-size: 12px;
 }
 .panel-tabs button[aria-selected="true"] {
-  background: #b91c1c;
+  background: #1d4ed8;
   color: #ffffff;
-  border-color: #ef4444;
+  border-color: #3b82f6;
   font-weight: 600;
 }
 .fx-btn-row {
@@ -746,16 +746,16 @@ aside form input {
 .fx-cat-head {
   margin-top: 6px;
   padding: 2px 6px;
-  background: #0a0a0c;
-  border-left: 2px solid #22c55e;
-  color: #4ade80;
+  background: #08090c;
+  border-left: 2px solid #10b981;
+  color: #34d399;
 }
 .fx-card[draggable="true"] {
   cursor: grab;
 }
 .clip.fx-over {
-  outline: 2px dashed #4ade80;
-  background: #143321;
+  outline: 2px dashed #34d399;
+  background: #132a24;
 }
 .fx-card {
   display: flex;
@@ -763,8 +763,8 @@ aside form input {
   justify-content: space-between;
   gap: 8px;
   padding: 8px;
-  background: #17181b;
-  border: 1px solid #3d2226;
+  background: #171a21;
+  border: 1px solid #262b36;
 }
 .fx-card strong {
   display: block;
@@ -773,8 +773,8 @@ aside form input {
 .fx-applied {
   margin-top: 8px;
   padding: 8px;
-  background: #111214;
-  border: 1px solid #3d2226;
+  background: #101217;
+  border: 1px solid #262b36;
 }
 .fx-applied summary {
   display: flex;
@@ -838,13 +838,13 @@ aside form input {
   stroke-width: 1;
 }
 .kf-node {
-  fill: #22c55e;
-  stroke: #0a0a0c;
+  fill: #34d399;
+  stroke: #08090c;
   stroke-width: 1;
   cursor: grab;
 }
 .kf-node:active {
   cursor: grabbing;
-  fill: #ef4444;
+  fill: #f43f5e;
 }
 

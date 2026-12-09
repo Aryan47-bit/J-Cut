@@ -294,7 +294,7 @@ export function Preview({
                     .map((pt) => `${pt.x * 100},${pt.y * 100}`)
                     .join(" ")}
                   fill="none"
-                  stroke="#22c55e"
+                  stroke="#10b981"
                   strokeWidth="0.6"
                 />
               ) : (
@@ -303,7 +303,7 @@ export function Preview({
                     .map((pt) => `${pt.x * 100},${pt.y * 100}`)
                     .join(" ")}
                   fill="none"
-                  stroke="#ef4444"
+                  stroke="#f43f5e"
                   strokeDasharray="1.8 1.2"
                   strokeWidth="0.7"
                 />
@@ -318,7 +318,7 @@ export function Preview({
                     y={pt.y * 100 - (isJoinTarget ? 2.1 : 1.4)}
                     width={isJoinTarget ? "4.2" : "2.8"}
                     height={isJoinTarget ? "4.2" : "2.8"}
-                    fill={isJoinTarget ? "#22c55e" : "#ef4444"}
+                    fill={isJoinTarget ? "#10b981" : "#f43f5e"}
                     stroke="#0a0a0c"
                     strokeWidth="0.4"
                   />
