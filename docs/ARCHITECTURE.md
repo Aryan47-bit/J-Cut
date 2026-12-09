@@ -1,0 +1,8 @@
+﻿# Architecture
+apps/web hosts the React editor, project browser and device/help screens. The editor keeps transport and draft state outside persisted manifests. packages/editor-core defines strict Zod schemas, half-open microsecond intervals, exact rational frame-boundary calculation, layered scene selection and atomic commands. Command batches apply to a clone, validate the full result and advance the revision once. The database checks the previous revision in its write transaction.
+
+packages/media-engine uses Mediabunny and WebCodecs to inspect immutable sources, read presentation-time-indexed frames and read audio samples. Source origin offsets are preserved. Workers create library thumbnails and peak strips. Preview schedules stereo blocks against an AudioContext clock. Export enumerates frames in order, draws the same scene, interleaves sample-aligned audio and awaits encoder backpressure. StreamTarget writes directly to a user-chosen file when selected. BufferTarget supports bounded browser downloads. Neither pipeline draws editor chrome or branding.
+
+apps/web/src/storage.ts protects OPFS staging and orphan reclamation using Web Locks and stores manifests and bounded history in Dexie. Backups contain manifests and source hashes. Restoration verifies user-supplied originals and creates a separate project.
+
+packages/editor-core/planner.ts translates supported offline phrases to typed commands. apps/api offers an optional structured OpenAI adapter. Browser validation constrains a provider reply to the chosen selection and current revision. The server receives the consented text and timing data only. No backend is required for import, editing, save or export.

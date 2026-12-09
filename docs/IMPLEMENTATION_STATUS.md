@@ -1,0 +1,18 @@
+# Implementation tracker
+
+The repository initially contained a clean main branch with only .gitattributes. `implementation.md` preserves the supplied specification. Status below refers to exercised workflows. See `docs/TEST_MATRIX.md` for commands and measurements.
+
+| Phase | Current result | Remaining gate work |
+|---|---|---|
+| 0 · Media feasibility | Windows desktop Chrome independently verified both MP4 with AAC and WebM with Opus. Fixture generator, capability page, lockfiles, strict TypeScript, lint, CI configuration and production build exist. | Complete distribution license inventory and device matrix. |
+| 1 · Core engine | Two real sources, half-open integer timeline, atomic schema-validated edits, locks, split, trim, move, delete, revision checks, persistent undo/redo, worker source thumbnails/waveforms. Export cut at exactly frame 60. | Full fractional/VFR fixture coverage, command retry IDs and performance measurements. |
+| 2 · Manual editor | Four visual/audio lanes with inline hide/mute/solo/lock headers, drag, zoom, magnetic snap, markers, titles, transforms, symmetric crop, opacity, source fades, separate audio, aspect ratio, ripple, interactive preview drag/guides, local project CRUD, landing `/` and starter `/templates` routes, storage estimate/persistence controls. Reopened and restored a 32-second layered edit using SHA-256 relinking. | Dynamic track management, clip edge-trim handles, and full accessibility audit. |
+| 3 · Export | Shared frame compositor and audio mixer, frame progress, cancellation, supported container selection, 720p/1080p, 24/25/30/60 FPS, 4/8/12 Mbps bitrate presets, custom filename, approximate size estimate, bounded download and optional direct file stream. 720p frame/audio verification complete. | Hardware benchmarks, long exports, and expanded format-setting coverage. |
+| 4 · Editing assistant | Offline command interpreter (20+ patterns including speed, grades, keyframes, transitions, markers, titles), validated draft preview/apply/discard, persistent undo, and local AI edit history. Optional loopback FastAPI/OpenAI structured planner passes disabled-provider and consent tests. | Live provider evaluation requires owner-approved credentials and budget. |
+| 5 · Intelligence | Local RMS silence detection and ripple cuts, SRT/VTT import/export, transcript search and phrase cut, sampled-frame scene detection, audio onset beat detection and cut sync, highlight selection, and saliency-based 9:16 smart reframe. | Local/Faster-Whisper speech-to-text model integration and quality evaluation. |
+| 6 · Creator tools | Transitions (`dissolve`, `wipe_left`, `wipe_right`, `slide_left`, `zoom`), color grading presets (`cinematic`, `warm`, `cool`, `bw`, `vivid`) + manual adjustments in both PixiJS WebGL and Canvas2D, keyframes with easing (`hold`, `linear`, `easeIn`, `easeOut`, `easeInOut`), constant speed (`0.25x–4x`), markers, and starter templates. | LUT/curve support and draft version comparison UI. |
+| 7 · Release | Local tests (33 unit/property/eval tests, 3 Playwright E2E workflows, 2 Python API tests), production build and CI workflow available. | Benchmark and compatibility matrix, complete release and license review. |
+| 8 · Professional expansion | Pending. | Masks, tracking, audio processing, speed ramps/reverse and 4K. |
+| 9 · Platform services | Pending. | Accounts, collaboration, optional cloud jobs and generation. |
+
+Current bounded mode accepts eight 64 MiB sources, each at most two minutes. Source audio is decoded to bounded stereo buffers. The render loop mixes smaller blocks. Increase limits only after streaming source audio and memory regressions are tested. Keep all paid and public services disabled unless explicitly authorized.

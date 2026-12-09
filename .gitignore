@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+test-results/
+fixtures/generated/
+.pnpm-store/
+.artifacts/
+__pycache__/
+.venv/
+.ruff_cache/
+.pytest_cache/

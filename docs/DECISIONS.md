@@ -1,0 +1,7 @@
+﻿# Engineering decisions
+- Preserve original files in an app-owned OPFS directory. Stage randomly named immutable objects before a single Dexie manifest and metadata transaction. Use Web Locks while staging/reclaiming. Deleting a project checks current and historical references, including duplicated projects. The fallback stores bounded blobs in the same IndexedDB transaction.
+- Start with one React/Vite app and independently testable engine modules. TypeScript 7.0.2 failed the installed typescript-eslint runtime check. TypeScript 6.0.3 passes with the pinned tooling.
+- Begin with a bounded Canvas2D reference renderer. The renderer shares source-time evaluation, transforms, crop, text layout and audio with export. Single-in-flight preview draws coalesce seeks and playback frames.
+- The 48 kHz mixer resamples decoded source audio on import, then reads only active clip ranges into export/playback blocks. The two-minute and eight-source limits bound this build while streaming source decode remains under development.
+- Use desktop Chrome for browser testing, with independent native FFmpeg/ffprobe verification. The FFmpeg binary packaged by @ffmpeg-installer works on this Windows environment without requiring installation on PATH.
+- The optional API is a loopback single-user development service. The model can propose only allowlisted, selected-clip operations. The browser allocates IDs, validates the resulting timeline, displays a draft and commits on approval. No configured credentials or paid requests were used.

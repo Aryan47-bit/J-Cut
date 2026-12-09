@@ -1,0 +1,1 @@
+Read implementation.md. Keep edits deterministic, time in integer microseconds and source media immutable. Verify export bytes independently. Update docs/TEST_MATRIX.md with actual results. Keep cloud disabled by default.
