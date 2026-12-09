@@ -1686,36 +1686,36 @@ function Editor({ id }: { id: string }) {
                 label="Timeline start (s)"
                 value={+seconds(insp.start)}
                 onEdit={(n) =>
-                  edit({
+                  editMany((clip) => ({
                     type: "move",
-                    id: insp.id,
+                    id: clip.id,
                     start: Math.round(n * 1e6),
-                    track: insp.track,
-                  })
+                    track: clip.track,
+                  }))
                 }
               />
               <Numeric
                 label="Source in (s)"
                 value={insp.in / 1e6}
                 onEdit={(n) =>
-                  edit({
+                  editMany((clip) => ({
                     type: "trim",
-                    id: insp.id,
+                    id: clip.id,
                     in: Math.round(n * 1e6),
-                    out: insp.out,
-                  })
+                    out: clip.out,
+                  }))
                 }
               />
               <Numeric
                 label="Source out (s)"
                 value={insp.out / 1e6}
                 onEdit={(n) =>
-                  edit({
+                  editMany((clip) => ({
                     type: "trim",
-                    id: insp.id,
-                    in: insp.in,
+                    id: clip.id,
+                    in: clip.in,
                     out: Math.round(n * 1e6),
-                  })
+                  }))
                 }
               />
               {(["volume", "opacity", "rotation", "scale"] as const).map(

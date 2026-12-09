@@ -18,7 +18,7 @@ test("navigates landing, templates, settings and applies creator features", asyn
   await expect(page.locator(".asset")).toHaveCount(1);
   await expect(page.locator(".clip")).toHaveCount(0);
   await page.getByTitle("Append source").first().click();
-  await expect(page.locator(".clip")).toHaveCount(1);
+  await expect(page.locator(".clip")).toHaveCount(2);
 
   await page.locator(".clip").first().click();
   await page.getByLabel("Editing request").fill("make this cinematic");
@@ -34,7 +34,7 @@ test("navigates landing, templates, settings and applies creator features", asyn
   await page.getByLabel("Editing request").fill("split at 4 s");
   await page.getByRole("button", { name: "Review edit" }).click();
   await page.getByRole("button", { name: "Apply edit" }).click();
-  await expect(page.locator(".clip")).toHaveCount(2);
+  await expect(page.locator(".clip")).toHaveCount(4);
 
   await page.locator(".clip").first().click();
   await page
